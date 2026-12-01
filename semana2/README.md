@@ -1,4 +1,4 @@
-# Taller Práctico Semana 2: Mi primer modelo orientado a objetos en Python
+# Taller Práctico Semana 2
 
 **Asignatura:** Programación Orientada a Objetos  
 **Tema:** Técnicas de programación (Clases, Objetos, Abstracción y Encapsulación)  
